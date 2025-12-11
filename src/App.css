@@ -1,0 +1,80 @@
+:root{
+  --bg:#0a192f;
+  --bg-alt:#112240;
+  --text:#ccd6f6;
+  --muted:#8892b0;
+  --accent:#64ffda;
+  --card:#0b1e34;
+  --border:#233554;
+  --radius:14px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif}
+a{color:var(--text);text-decoration:none}
+a:hover{color:var(--accent)}
+
+.nav{
+  position:sticky;top:0;z-index:10;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 26px;background:var(--bg-alt);border-bottom:1px solid var(--border)
+}
+.nav .brand{font-weight:700;color:var(--accent)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.btn{
+  padding:8px 14px;border:1px solid var(--accent);border-radius:8px;color:var(--accent)
+}
+.btn:hover{background:var(--accent);color:var(--bg)}
+
+.hero{
+  padding:88px 24px;text-align:center;max-width:980px;margin:0 auto
+}
+.hero h1{font-size:42px;margin:0 0 8px}
+.accent{color:var(--accent)}
+.hero p{color:var(--muted);line-height:1.6;margin:0 auto 18px;max-width:780px}
+.hero-links{display:flex;gap:14px;justify-content:center;margin-top:8px}
+.link{opacity:.9}
+.btn-outline{background:transparent}
+
+.section{
+  padding:56px 24px;max-width:1040px;margin:0 auto
+}
+.section h2{margin:0 0 18px;font-size:28px}
+.section.alt{background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:18px 18px;margin:14px 0
+}
+.meta{color:var(--muted);font-size:14px;margin-top:-4px;margin-bottom:6px}
+
+.bullets{margin:8px 0 0 0}
+.bullets li{margin:6px 0}
+.bullets.compact li{margin:4px 0}
+.grid{display:grid;gap:16px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+
+.contact{list-style:none;padding:0;margin-top:8px}
+.contact li{margin:6px 0}
+
+.footer{
+  text-align:center;padding:28px;background:var(--bg-alt);border-top:1px solid var(--border);color:var(--muted)
+}
+
+@media (min-width:900px){
+  .hero h1{font-size:54px}
+}
+
+.about-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.profile-pic {
+  width: 240px;
+  height: 240px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+}
